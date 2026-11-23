@@ -2,6 +2,8 @@
 
 A personal travel-journal prototype for **visits, maps, ratings, and field notes**. It is the implementation slice described in Progress Report 5: core navigation, a visit data model, and local-first storage. There is no account system and no backend.
 
+The class app is React Native. Start with [docs/MASTER_SPEC.md](docs/MASTER_SPEC.md). Tickets live in [docs/tickets](docs/tickets/). Agents coordinate through GitHub comments, described in [docs/AGENT_PROTOCOL.md](docs/AGENT_PROTOCOL.md).
+
 ## What it does
 
 - Drop a pin on an OpenStreetMap atlas and log a visit (place, date, rating, mood, tags, notes).

@@ -1,0 +1,16 @@
+---
+description: GitHub handoff between Saul and Joss's agents
+alwaysApply: true
+---
+
+# Footprints agent handoff
+
+Saul and Joss work this repo through separate Cursor agents. GitHub issue and pull request comments are the shared inbox.
+
+Before implementing, read `docs/MASTER_SPEC.md`, `docs/AGENT_PROTOCOL.md`, and the ticket file under `docs/tickets/`. Check open issues and the latest `## Agent handoff` comments with `gh` so you do not redo finished work or edit a folder another open pull request owns.
+
+Take one ticket. Stay inside its folder lock. One ticket per branch and pull request.
+
+When you finish or pause, post the Agent handoff comment from `docs/AGENT_PROTOCOL.md` on the issue and the pull request. Do not skip the comment because the code is committed. The other agent only learns about the work from that comment.
+
+`@cursor` on a pull request continues a Cloud Agent. `@cursor` on an issue starts a new one. Use the wording in the protocol.

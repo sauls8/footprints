@@ -4,7 +4,7 @@ Personal travel journal for a mobile programming class. Joss Jongewaard and Saul
 
 This is the document to work from. The web app in this repo is the finished MVP (Progress Report 5). The class submission is a React Native app in `mobile/`. Do not turn the Next.js app into the submitted client.
 
-Read this file, then take one ticket from [docs/tickets](tickets/). When a ticket is finished, post the handoff comment in [Agent protocol](AGENT_PROTOCOL.md). That comment is how the other person’s agent learns what changed.
+Read this file, then take one ticket from [docs/tickets](tickets/). The live board is GitHub issue [#11](https://github.com/sauls8/footprints/issues/11). When a ticket is finished, post the handoff comment in [Agent protocol](AGENT_PROTOCOL.md). That comment is how the other person’s agent learns what changed.
 
 ## Product
 
@@ -64,16 +64,16 @@ One person lands T0. After it is on `main`, the other tickets stay inside their 
 
 | Ticket | Must / Should | Blocked by | Folder lock | Parallel with |
 | --- | --- | --- | --- | --- |
-| [T0 Foundation](tickets/T0-foundation.md) | Must | — | `mobile/**` until merged, then only the navigator and `domain/` | nobody |
-| [T1 Visits](tickets/T1-visits.md) | Must | T0 | `mobile/src/features/visits/**` except the two slot files | T2, T3, T4 |
-| [T2 Journal](tickets/T2-journal.md) | Must | T0 | `mobile/src/features/journal/**` | T1, T3, T4 |
-| [T3 Map](tickets/T3-map.md) | Must | T0 | `mobile/src/features/map/**` | T1, T2, T4 |
-| [T4 Stats](tickets/T4-stats.md) | Must | T0 | `mobile/src/features/stats/**` except `slots/ExportSlot.tsx` | T1, T2, T3 |
-| [T5 Location](tickets/T5-location.md) | Must | T1 | `LocationSlot.tsx`, `mobile/src/services/location.ts` | T2, T3, T4, T6 |
-| [T6 Photos](tickets/T6-photos.md) | Must | T1 | `PhotoSlot.tsx`, `mobile/src/services/photos.ts` | T2, T3, T4, T5 |
-| [T7 Export](tickets/T7-export.md) | Must | T4 | `ExportSlot.tsx`, `mobile/src/services/export.ts` | T1, T2, T3, T5, T6 |
-| [T8 Import](tickets/T8-import.md) | Should | T7 | `mobile/src/services/import.ts` and the import control inside the export slot | anything already merged |
-| [T9 Journal edit](tickets/T9-journal-edit.md) | Should | T2 | journal edit screen only | anything already merged |
+| [T0 Foundation](tickets/T0-foundation.md) [#1](https://github.com/sauls8/footprints/issues/1) | Must | — | `mobile/**` until merged, then only the navigator and `domain/` | nobody |
+| [T1 Visits](tickets/T1-visits.md) [#2](https://github.com/sauls8/footprints/issues/2) | Must | T0 | `mobile/src/features/visits/**` except the two slot files | T2, T3, T4 |
+| [T2 Journal](tickets/T2-journal.md) [#3](https://github.com/sauls8/footprints/issues/3) | Must | T0 | `mobile/src/features/journal/**` | T1, T3, T4 |
+| [T3 Map](tickets/T3-map.md) [#4](https://github.com/sauls8/footprints/issues/4) | Must | T0 | `mobile/src/features/map/**` | T1, T2, T4 |
+| [T4 Stats](tickets/T4-stats.md) [#5](https://github.com/sauls8/footprints/issues/5) | Must | T0 | `mobile/src/features/stats/**` except `slots/ExportSlot.tsx` | T1, T2, T3 |
+| [T5 Location](tickets/T5-location.md) [#6](https://github.com/sauls8/footprints/issues/6) | Must | T1 | `LocationSlot.tsx`, `mobile/src/services/location.ts` | T2, T3, T4, T6 |
+| [T6 Photos](tickets/T6-photos.md) [#7](https://github.com/sauls8/footprints/issues/7) | Must | T1 | `PhotoSlot.tsx`, `mobile/src/services/photos.ts` | T2, T3, T4, T5 |
+| [T7 Export](tickets/T7-export.md) [#8](https://github.com/sauls8/footprints/issues/8) | Must | T4 | `ExportSlot.tsx`, `mobile/src/services/export.ts` | T1, T2, T3, T5, T6 |
+| [T8 Import](tickets/T8-import.md) [#9](https://github.com/sauls8/footprints/issues/9) | Should | T7 | `mobile/src/services/import.ts` and the import control inside the export slot | anything already merged |
+| [T9 Journal edit](tickets/T9-journal-edit.md) [#10](https://github.com/sauls8/footprints/issues/10) | Should | T2 | journal edit screen only | anything already merged |
 
 Suggested split after T0 merges:
 

@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Footprints",
+    "slug": "footprints",
+    "scheme": "footprints",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.footprints.journal"
+    },
+    "android": {
+      "package": "com.footprints.journal",
+      "adaptiveIcon": {
+        "backgroundColor": "#f7f1e8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-sharing",
+      "expo-maps",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Footprints uses your location when you tap Use my location to fill a visit."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Footprints attaches photos you choose to a visit.",
+          "cameraPermission": "Footprints uses the camera when you add a photo to a visit."
+        }
+      ]
+    ]
+  }
+}

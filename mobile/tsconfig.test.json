@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "outDir": "dist-test",
+    "rootDir": "src",
+    "types": ["node"]
+  },
+  "include": [
+    "src/domain/**/*.ts",
+    "src/data/model.ts",
+    "src/data/model.test.ts",
+    "src/domain/stats.test.ts"
+  ]
+}

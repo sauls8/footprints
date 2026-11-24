@@ -2,7 +2,23 @@
 
 A personal travel-journal prototype for **visits, maps, ratings, and field notes**. It is the implementation slice described in Progress Report 5: core navigation, a visit data model, and local-first storage. There is no account system and no backend.
 
-The class app is React Native. Start with [docs/MASTER_SPEC.md](docs/MASTER_SPEC.md). Tickets live in [docs/tickets](docs/tickets/). Agents coordinate through GitHub comments, described in [docs/AGENT_PROTOCOL.md](docs/AGENT_PROTOCOL.md).
+The class app is React Native, in `mobile/`. Start with [docs/MASTER_SPEC.md](docs/MASTER_SPEC.md). Tickets live in [docs/tickets](docs/tickets/). Agents coordinate through GitHub comments, described in [docs/AGENT_PROTOCOL.md](docs/AGENT_PROTOCOL.md).
+
+## Native app
+
+```bash
+cd mobile
+npm install
+npx expo start
+```
+
+Open the project in Expo Go. The phone app uses Expo Router tabs (Map, Visits, Journal, Stats), on-device storage, and the Expo map, location, photo, and share modules. A standalone Android build needs a Google Maps key in `mobile/app.json`; the class demo target is Expo Go. Domain checks:
+
+```bash
+cd mobile
+npm run test:domain
+npm run typecheck
+```
 
 ## What it does
 

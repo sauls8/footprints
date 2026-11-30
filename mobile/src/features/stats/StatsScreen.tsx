@@ -8,6 +8,7 @@ import {
   uniquePlaces,
   visitsThisYear,
 } from "@/domain/stats";
+import { supabase } from "@/services/supabase";
 import { colors } from "@/theme";
 import { ExportSlot } from "./slots/ExportSlot";
 
@@ -55,6 +56,15 @@ export function StatsScreen() {
         </>
       )}
       <ExportSlot />
+      <QuietButton
+        label="Sign out"
+        onPress={() => {
+          Alert.alert("Sign out?", "Visits already on this phone stay here.", [
+            { text: "Cancel", style: "cancel" },
+            { text: "Sign out", onPress: () => void supabase.auth.signOut() },
+          ]);
+        }}
+      />
       <QuietButton
         label="Restore demo atlas"
         onPress={() => {

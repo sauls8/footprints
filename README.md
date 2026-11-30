@@ -9,10 +9,13 @@ The class app is React Native, in `mobile/`. Start with [docs/MASTER_SPEC.md](do
 ```bash
 cd mobile
 npm install
+cp .env.example .env.local
 npx expo start
 ```
 
-Open the project in Expo Go. The phone app uses Expo Router tabs (Map, Visits, Journal, Stats), on-device storage, and the Expo map, location, photo, and share modules. A standalone Android build needs a Google Maps key in `mobile/app.json`; the class demo target is Expo Go. Domain checks:
+Put the Supabase project URL and publishable key in `mobile/.env.local`. That file stays on your machine. Do not commit it, and do not use the secret key.
+
+Open the project in Expo Go. The phone app uses Expo Router tabs (Map, Visits, Journal, Stats), email sign-in, on-device storage, and the Expo map, location, photo, and share modules. Android Studio can run an emulator with `npx expo run:android` from `mobile/`. A native Android map needs a Google Maps key in `mobile/app.json`. Domain checks:
 
 ```bash
 cd mobile
